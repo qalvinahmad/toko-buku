@@ -6,6 +6,8 @@
 
 > Prices and stock are examples. Shop address, opening hours and contact details are not filled in yet.
 
+**[Live demo](https://toko-roudhotul-jannah.vercel.app)**
+
 ## Features
 
 - Shopping list with a running total
